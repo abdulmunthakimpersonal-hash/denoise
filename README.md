@@ -11,6 +11,7 @@ Drop in a sound file or a video. Denoise listens to it, says in plain words what
 - **Your sound never leaves your PC.** No account, no upload, no cloud.
 - **Your original stays as it is.** The result is a new file, in `Videos\Denoise`. In a video only the sound is changed, not the picture.
 - **It runs in the background,** below other programs, and cleans one recording at a time.
+- **It learns the sound you like.** Hear a few versions of your own recording without knowing which is which, and pick the best, twice. Every voice you clean after that gets your sound.
 - **More when you want it:** tone, sharp s sounds, even volume, rumble, loudness, and WAV, FLAC, MP3 or M4A.
 - **Claude can use it too.** Ask Claude to clean a file and watch it happen in the app.
 
