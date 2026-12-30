@@ -24,7 +24,7 @@ Drop in a sound file or a video. Denoise listens to it, says in plain words what
 
 You can stop the download and carry on later. Every file is checked before it is used. After that, cleaning works without internet.
 
-Your PC needs a 64-bit processor by Intel or AMD. *Studio* used about 2.5 GB of memory in our test. A graphics card is not needed: on Windows 11 *Studio* uses the graphics chip that most processors have, and without one it only takes longer.
+Your PC needs a 64-bit processor by Intel or AMD. *Studio* used about 1.2 GB of memory in our test. A graphics card is not needed: on Windows 11 *Studio* uses the graphics chip that most processors have, and without one it only takes longer.
 
 ## Use it from Claude
 
@@ -63,7 +63,7 @@ These are measurements from one laptop with a small processor (Intel i5-1155G7) 
 | Simple noise remover, with treble | about 8 times faster than real time | 16% | 288 MB |
 | AI noise model | about 1.2 to 1.5 times faster than real time | 24% | 206 to 429 MB |
 | Repair | about 1.5 times faster than real time | 21% | 623 MB |
-| Studio, with the graphics chip in the processor | one minute of sound takes about 40 s | 21% | about 2.5 GB |
+| Studio, with the graphics chip in the processor | one minute of sound takes about 40 s to 1 min | 10% | about 1.2 GB |
 | Changing tone, loudness or format afterwards | about a second for a short recording | | |
 
 And this is how close the result came to a perfect recording, in decibels. Higher is better. The voices were made by a computer, which is easier than real life:
