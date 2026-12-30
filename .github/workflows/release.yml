@@ -1,0 +1,47 @@
+# Turns what was pushed to the branch "upload" into a release. There are two kinds:
+#
+#   a version   Denoise_1.2.3_x64-setup.exe, its .sig, latest.json, notes.md and SHA256SUMS.txt. Becomes v1.2.3, the latest release
+#   models-1    the two AI models that are kept here. Never the latest release
+#
+# Both also hold this file, unchanged: GitHub only starts a workflow that is in the pushed commit itself. The checks are not
+# taken from there but from main, in .github/release.py. When a check fails, nothing is published and the branch stays.
+# No secret is needed. The setup program was signed before it came here, and the key is not on GitHub.
+name: Release
+on:
+  push:
+    branches: [upload]
+permissions: {}
+concurrency:
+  group: release
+  cancel-in-progress: false # never in the middle of publishing
+jobs:
+  check:
+    name: Check
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with: { path: upload, persist-credentials: false }
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with: { ref: main, path: main, persist-credentials: false }
+      - run: python3 main/.github/release.py check
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+  publish:
+    name: Publish
+    needs: check
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: write # makes the release and deletes the branch "upload"
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with: { path: upload, persist-credentials: false }
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with: { ref: main, path: main, persist-credentials: false }
+      - run: python3 main/.github/release.py publish
+        env:
+          GH_TOKEN: ${{ github.token }}

@@ -1,0 +1,50 @@
+Denoise License
+Copyright (c) 2026 abdulmunthakimpersonal-hash. All rights reserved.
+
+"Denoise" means everything in this repository and in its releases: source
+code, built files, apps, design, interface, texts, pictures and documentation,
+except for the parts by others in section 4.
+
+1. What you may do
+   You may download, install and run unmodified copies of Denoise on computers
+   you use, for yourself or at work, free of charge. Your agent may do this for
+   you. The recordings and videos you clean with it stay yours, also for
+   commercial use. You may link to it, and show it in reviews, videos and posts.
+
+2. What you may not do
+   Without written permission from the copyright holder, you may not:
+   a) copy, publish, share, sell, rent or sublicense Denoise or any part of it,
+      except for the copies section 1 allows;
+   b) change it, translate it, port it to another language or platform, or make
+      anything based on it;
+   c) use its code, structure, design or texts, in whole or in part, to make
+      another product or service, with or without the help of AI;
+   d) reverse engineer, decompile or take it apart, except where the law or
+      section 4 allows this regardless of what a license says;
+   e) use it to train, fine-tune or test AI models;
+   f) remove or change this license or any copyright notice;
+   g) use the name "Denoise" together with its icon or its look for anything of
+      your own.
+
+3. GitHub
+   Publishing this repository on GitHub lets other GitHub users view it, and
+   fork it within GitHub, as far as GitHub's Terms of Service require. It gives
+   no other rights.
+
+4. Parts by others
+   Denoise contains and fetches programs, packages and AI models by others,
+   which keep their own licenses. They are listed in NOTICES.md. This license
+   does not limit your rights to them. Where the GNU Lesser General Public
+   License of libsndfile requires it, you may change Denoise for your own use
+   and reverse engineer it to debug such changes.
+
+5. No warranty
+   Denoise is provided as it is, without any warranty. As far as the law
+   allows, the copyright holder is not liable for any damage from using it.
+
+6. End
+   These permissions end by themselves if you break this license. You then have
+   to delete all copies.
+
+To ask for permission, open an issue at
+https://github.com/abdulmunthakimpersonal-hash/denoise/issues
